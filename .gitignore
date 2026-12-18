@@ -1,0 +1,24 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.log
+
+# Testing and tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Godot generated cache
+.godot/
+
+# IDE
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
