@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://lqb4jp7sueo3"]
+
+[ext_resource type="Script" uid="uid://c82vx4nus6cxv" path="res://enemy.gd" id="1_7k104"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7xaro"]
+size = Vector2(32, 32)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=905647402]
+script = ExtResource("1_7k104")
+
+[node name="Visual" type="Polygon2D" parent="." unique_id=558957630]
+color = Color(0.9945473, 0, 0.19669724, 1)
+polygon = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=676236287]
+shape = SubResource("RectangleShape2D_7xaro")
