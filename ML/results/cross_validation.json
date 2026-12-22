@@ -1,0 +1,37 @@
+{
+  "dataset": "data\\game_sessions.csv",
+  "samples": 3000,
+  "cv": {
+    "splitter": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "scoring": "accuracy"
+  },
+  "models": {
+    "decision_tree": {
+      "name": "Decision Tree",
+      "fold_accuracies": [
+        0.935,
+        0.95,
+        0.9316666666666666,
+        0.9383333333333334,
+        0.935
+      ],
+      "mean_accuracy": 0.9380000000000001,
+      "std_population": 0.006359594676112949
+    },
+    "random_forest": {
+      "name": "Random Forest",
+      "fold_accuracies": [
+        0.97,
+        0.9766666666666667,
+        0.9716666666666667,
+        0.9716666666666667,
+        0.9666666666666667
+      ],
+      "mean_accuracy": 0.9713333333333333,
+      "std_population": 0.003231786571610892
+    }
+  }
+}
