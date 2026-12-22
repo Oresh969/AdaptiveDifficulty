@@ -9,8 +9,12 @@ size = Vector2(32, 32)
 script = ExtResource("1_7k104")
 
 [node name="Visual" type="Polygon2D" parent="." unique_id=558957630]
-color = Color(0.9945473, 0, 0.19669724, 1)
-polygon = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+color = Color(1, 0.3, 0.37, 1)
+polygon = PackedVector2Array(0, -18, 15, -7, 15, 7, 0, 18, -15, 7, -15, -7)
+
+[node name="Core" type="Polygon2D" parent="." unique_id=120488002]
+color = Color(1, 0.72, 0.67, 0.72)
+polygon = PackedVector2Array(0, -7, 6, 0, 0, 7, -6, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=676236287]
 shape = SubResource("RectangleShape2D_7xaro")

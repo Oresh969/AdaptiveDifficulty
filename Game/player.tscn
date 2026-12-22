@@ -9,10 +9,18 @@ size = Vector2(32, 32)
 script = ExtResource("1_4flbx")
 
 [node name="Visual" type="Polygon2D" parent="." unique_id=1133190677]
-color = Color(0.055708498, 0, 0.6877027, 1)
-polygon = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+color = Color(0.22, 0.83, 0.96, 1)
+polygon = PackedVector2Array(-15, -15, 15, -15, 15, 15, -15, 15)
+
+[node name="Core" type="Polygon2D" parent="." unique_id=120488001]
+color = Color(0.75, 0.97, 1, 0.9)
+polygon = PackedVector2Array(-6, -6, 6, -6, 6, 6, -6, 6)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=416898791]
 shape = SubResource("RectangleShape2D_sh265")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1607559818]
+limit_left = -576
+limit_top = -324
+limit_right = 576
+limit_bottom = 324

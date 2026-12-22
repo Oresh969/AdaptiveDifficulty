@@ -1,7 +1,9 @@
-[gd_scene format=3 uid="uid://bbaptxd61j7so"]
+[gd_scene load_steps=7 format=3 uid="uid://bbaptxd61j7so"]
 
 [ext_resource type="PackedScene" uid="uid://lqb4jp7sueo3" path="res://enemy.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://ds2jso4k541ea" path="res://player.tscn" id="2_h2yge"]
+[ext_resource type="Script" path="res://main.gd" id="3_main"]
+[ext_resource type="Script" path="res://arena_background.gd" id="4_bg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
 size = Vector2(1155, 32)
@@ -10,13 +12,15 @@ size = Vector2(1155, 32)
 size = Vector2(712, 32)
 
 [node name="Main" type="Node2D" unique_id=541023974]
+script = ExtResource("3_main")
 
 [node name="Background" type="ColorRect" parent="." unique_id=2055001614]
 offset_left = -576.0
 offset_top = -324.0
-offset_right = 577.0
+offset_right = 576.0
 offset_bottom = 324.0
-color = Color(0.1882353, 0.21176471, 0.2509804, 1)
+color = Color(0.055, 0.078, 0.122, 1)
+script = ExtResource("4_bg")
 
 [node name="TopWall" type="StaticBody2D" parent="." unique_id=116246587]
 
@@ -45,6 +49,3 @@ rotation = 1.5707964
 shape = SubResource("RectangleShape2D_4flbx")
 
 [node name="Player" parent="." unique_id=1168153807 instance=ExtResource("2_h2yge")]
-
-[node name="Enemy" parent="." unique_id=905647402 instance=ExtResource("2_0xm2m")]
-position = Vector2(-300, 0)
